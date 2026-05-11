@@ -1,0 +1,6 @@
+streamlit
+pandas
+openpyxl
+requests
+python-dotenv
+python-dateutil
